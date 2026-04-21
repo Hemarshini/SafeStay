@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cmd *)",
+      "Bash(chmod +x start.sh)",
+      "Bash(curl -s http://localhost:8000/health)",
+      "Bash(python -c \"import sys; print\\(sys.version\\)\")",
+      "Bash(python -c \"from fastapi import FastAPI; print\\('FastAPI OK'\\)\")",
+      "Bash(python -m uvicorn main:app --host 0.0.0.0 --port 8000)",
+      "Bash(python -c \"import main; print\\('imported'\\)\")",
+      "Bash(SAFESTAY_API_PORT=8000 python -m streamlit run app.py --server.port 8501 --server.headless true --theme.base dark)",
+      "Bash(curl *)",
+      "Bash(python -m json.tool)"
+    ]
+  }
+}
